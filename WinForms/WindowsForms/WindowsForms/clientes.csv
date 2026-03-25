@@ -1,0 +1,5 @@
+dni,nombre,apellidos,fechaNacimiento,telefono,email
+12345678A,Juan,García López,1990-05-15,612345678,juan@example.com
+87654321B,María,Martínez Ruiz,1985-03-22,698765432,maria@example.com
+11111111C,Pedro,Sánchez Gil,1992-11-08,611111111,pedro@example.com
+22222222D,Ana,López Fernández,1988-07-30,622222222,ana@example.com

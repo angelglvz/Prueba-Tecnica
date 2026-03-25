@@ -1,0 +1,34 @@
+[
+  {
+    "dni": "12345678A",
+    "nombre": "Juan",
+    "apellidos": "García López",
+    "fechaNacimiento": "1990-05-15",
+    "telefono": "612345678",
+    "email": "juan@example.com"
+  },
+  {
+    "dni": "87654321B",
+    "nombre": "María",
+    "apellidos": "Martínez Ruiz",
+    "fechaNacimiento": "1985-03-22",
+    "telefono": "698765432",
+    "email": "maria@example.com"
+  },
+  {
+    "dni": "11111111C",
+    "nombre": "Pedro",
+    "apellidos": "Sánchez Gil",
+    "fechaNacimiento": "1992-11-08",
+    "telefono": "611111111",
+    "email": "pedro@example.com"
+  },
+  {
+    "dni": "22222222D",
+    "nombre": "Ana",
+    "apellidos": "López Fernández",
+    "fechaNacimiento": "1988-07-30",
+    "telefono": "622222222",
+    "email": "ana@example.com"
+  }
+]
